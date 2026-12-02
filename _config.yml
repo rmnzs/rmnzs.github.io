@@ -1,0 +1,26 @@
+title: Your Name
+author: Your Name
+description: ""
+url: "" # e.g. "https://username.github.io"
+baseurl: "" # e.g. "/repo-name" if hosted as a project site
+
+markdown: kramdown
+# ins_logo: "./logo.png"
+
+tracking_id: # Google Analytics ID (optional)
+
+footer: yes
+footer_url: "https://github.com/ankitsultana/researcher"
+footer_text: "Page design by Ankit Sultana"
+
+sass:
+    style: compressed
+    sass_dir: _sass
+
+nav:
+ - name: "About"
+   link: "./"
+ - name: "Resume"
+   link: "resume.pdf"
+ - name: "Contact"
+   link: "contact"
