@@ -3,22 +3,11 @@ layout: default
 is_contact: true
 ---
 
-* Email: [you@example.com](mailto:you@example.com)
-
----
-
-## Mailing Address
-
-> Department / Office
->
-> Institution
->
-> City, State / Country
+* Email: [reuben.menezes@nottingham.ac.uk](mailto:Reuben.Menezes@nottingham.ac.uk)
 
 ---
 
 ## Social
 
-1. [GitHub](#)
-2. [Google Scholar](#)
-3. [LinkedIn](#)
+1. [GitHub](https://github.com/rmnzs)
+2. [Google Scholar](https://scholar.google.com/citations?user=Cs6dQB4AAAAJ)

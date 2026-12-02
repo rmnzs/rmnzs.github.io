@@ -1,7 +1,7 @@
-title: Your Name
-author: Your Name
-description: ""
-url: "" # e.g. "https://username.github.io"
+title: Reuben Menezes
+author: Reuben Menezes
+description: "Mathematics PhD student at the University of Nottingham."
+url: "https://rmnzs.github.io" 
 baseurl: "" # e.g. "/repo-name" if hosted as a project site
 
 markdown: kramdown
@@ -20,7 +20,5 @@ sass:
 nav:
  - name: "About"
    link: "./"
- - name: "Resume"
-   link: "resume.pdf"
  - name: "Contact"
    link: "contact"

@@ -7,23 +7,24 @@ layout: default
 <!-- Uncomment after adding your photo to the root directory -->
 <!-- <img class="profile-picture" src="profile.jpg" alt="Profile picture"> -->
 
-Write a brief introduction about yourself, your background, and your current role or affiliation.
+I am a mathematics PhD student at the [University of Nottingham](https://www.nottingham.ac.uk/mathematics/), under the supervision of Professors [Luis Espath](https://www.nottingham.ac.uk/mathematics/people/luis.espath) and [Kristoffer van der Zee](https://www.nottingham.ac.uk/mathematics/people/kg.vanderzee). My current focus is on the intersection of Riemannian optimization and PDE-constrained optimization.
+
 
 ## Research Interests
 
-Describe your research interests, focus areas, or ongoing work here.
+* Riemannian optimization
+* Stochastic optimization
+* PDE-constrained optimization
 
-## Publications
+## Papers
 
-1. Author(s). *Title of Paper*. Venue, Year. [[PDF](#)] [[Code](#)]
-2. Author(s). *Title of Paper*. Venue, Year. [[PDF](#)]
+1. S Baharlouei, I Brevis, **R Menezes**, D Pardo, KG Van Der Zee. *Exact Integration of ReLU-type Neural Networks for Solving PDEs*. arXiv preprint, 2026. [[Link](https://arxiv.org/pdf/2611.34085)]
 
-## Experience / Awards
+## Conference Talks
 
-Year | Role / Award | Details
------|--------------|--------
-2026 | Position or Award | Brief description
+* [Computational Methods in Applied Mathematics](https://www.tuwien.at/en/mg/asc/event/cmam2026), *'Riemannian Stochastic L-BFGS for Variational Inference in PDE-Constrained Inverse Problems'*, TU Wien, July 2026
 
-## References
+## Seminars & Workshops
 
-* Reference Name: Title, Department, Institution
+* [Stochastic Numerics and Statistical Learning: Theory and Applications Workshop](https://www.kaust.edu.sa/events/snsl26/), *'Adjoint-Free Gaussian Variational Inference for PDE-Constrained Optimization'*, KAUST, November 2026 (Poster)
+
