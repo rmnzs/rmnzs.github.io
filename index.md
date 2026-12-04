@@ -7,7 +7,7 @@ layout: default
 <!-- Uncomment after adding your photo to the root directory -->
 <!-- <img class="profile-picture" src="profile.jpg" alt="Profile picture"> -->
 
-I am a mathematics PhD student at the [University of Nottingham](https://www.nottingham.ac.uk/mathematics/), under the supervision of Professors [Luis Espath](https://www.nottingham.ac.uk/mathematics/people/luis.espath) and [Kristoffer van der Zee](https://www.nottingham.ac.uk/mathematics/people/kg.vanderzee). My current focus is on the intersection of Riemannian optimization and PDE-constrained optimization.
+I am a second year mathematics PhD student at the [University of Nottingham](https://www.nottingham.ac.uk/mathematics/), under the supervision of Professors [Luis Espath](https://www.nottingham.ac.uk/mathematics/people/luis.espath) and [Kristoffer van der Zee](https://www.nottingham.ac.uk/mathematics/people/kg.vanderzee). My current focus is on the intersection of Riemannian optimization and PDE-constrained optimization.
 
 
 ## Research Interests
@@ -27,4 +27,10 @@ I am a mathematics PhD student at the [University of Nottingham](https://www.not
 ## Seminars & Workshops
 
 * [Stochastic Numerics and Statistical Learning: Theory and Applications Workshop](https://www.kaust.edu.sa/events/snsl26/), *'Adjoint-Free Gaussian Variational Inference for PDE-Constrained Optimization'*, KAUST, November 2026 (Poster)
+
+## Links
+
+1. [GitHub](https://github.com/rmnzs)
+2. [Google Scholar](https://scholar.google.com/citations?user=Cs6dQB4AAAAJ)
+3. [Email me](mailto:Reuben.Menezes@nottingham.ac.uk)
 
