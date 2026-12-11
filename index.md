@@ -7,13 +7,13 @@ layout: default
 <!-- Uncomment after adding your photo to the root directory -->
 <!-- <img class="profile-picture" src="profile.jpg" alt="Profile picture"> -->
 
-I am a second year mathematics PhD student at the [University of Nottingham](https://www.nottingham.ac.uk/mathematics/), under the supervision of Professors [Luis Espath](https://www.nottingham.ac.uk/mathematics/people/luis.espath) and [Kristoffer van der Zee](https://www.nottingham.ac.uk/mathematics/people/kg.vanderzee). My current focus is on the intersection of Riemannian optimization and PDE-constrained optimization.
+I am a second year mathematics PhD student at the [University of Nottingham](https://www.nottingham.ac.uk/mathematics/), under the supervision of Professors [Luis Espath](https://www.nottingham.ac.uk/mathematics/people/luis.espath) and [Kristoffer van der Zee](https://www.nottingham.ac.uk/mathematics/people/kg.vanderzee). My current focus is on PDE-constrained optimization using Riemannian geometry.
 
 
 ## Research Interests
 
-* Riemannian optimization
-* Stochastic optimization
+* Optimization on manifolds
+* Deep learning for PDEs
 * PDE-constrained optimization
 
 ## Papers
