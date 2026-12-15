@@ -53,6 +53,28 @@
             }
         }
     }
+    .mountain-figure {
+        float: right;
+        width: 220px;
+        margin: 5px 0 15px 25px;
+        img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+        figcaption {
+            font-size: 11px;
+            color: #666;
+            margin-top: 5px;
+            line-height: 1.35;
+        }
+        @media (max-width: 550px) {
+            float: none;
+            width: 240px;
+            max-width: 100%;
+            margin: 15px auto 20px auto;
+        }
+    }
     img {
         text-align: center;
         width: 100%;

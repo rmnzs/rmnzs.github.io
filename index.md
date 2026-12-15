@@ -2,6 +2,13 @@
 layout: default
 ---
 
+<figure class="mountain-figure">
+  <img src="photo.jpg" width="750" height="1000" alt="A picture of me on a mountain.">
+  <figcaption>
+    <em><a href="https://samclose.net/">Mathematicians' personal web pages are expected to have a picture of them on a mountain somewhere.</a> This mountain is Serra de Santa Justa, near Porto.</em>
+  </figcaption>
+</figure>
+
 ## About Me
 
 <!-- Uncomment after adding your photo to the root directory -->
